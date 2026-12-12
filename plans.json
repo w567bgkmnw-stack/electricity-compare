@@ -1,7 +1,7 @@
 {
  "source": "https://www.supermarker.themarker.com/bills/electricity",
- "checked": "03/12/2026",
- "updated": "2026-12-04",
+ "checked": "12/12/2026",
+ "updated": "2026-12-12",
  "plans": [
   {
    "id": "sm-161",
@@ -175,6 +175,24 @@
    "note": "לא מיועד למונה סולרי"
   },
   {
+   "id": "sm-177",
+   "sup": "פזגז חשמל",
+   "name": "חוסכים קבוע",
+   "disc": 6,
+   "from": 0,
+   "to": 24,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fee": 2.9
+  },
+  {
    "id": "sm-171",
    "sup": "HOT energy",
    "name": "חוסכים ביום",
@@ -239,24 +257,6 @@
    ],
    "smart": true,
    "hol": true
-  },
-  {
-   "id": "sm-177",
-   "sup": "פזגז חשמל",
-   "name": "חוסכים קבוע",
-   "disc": 5,
-   "from": 0,
-   "to": 24,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "fee": 2.9
   },
   {
    "id": "sm-166",
